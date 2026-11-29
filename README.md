@@ -42,6 +42,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
@@ -88,6 +89,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Enumeration
 |  |
