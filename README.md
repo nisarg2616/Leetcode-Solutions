@@ -36,6 +36,7 @@
 ## Array
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0905-sort-array-by-parity](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0905-sort-array-by-parity) |
@@ -117,6 +118,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [3693-climbing-stairs-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3693-climbing-stairs-ii) |
 ## Greedy
 |  |
