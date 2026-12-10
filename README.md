@@ -36,6 +36,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0198-house-robber](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -132,4 +133,8 @@
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
