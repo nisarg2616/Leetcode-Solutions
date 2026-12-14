@@ -40,6 +40,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0198-house-robber](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0198-house-robber) |
+| [0414-third-maximum-number](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0905-sort-array-by-parity](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0905-sort-array-by-parity) |
@@ -89,6 +90,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0414-third-maximum-number](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0905-sort-array-by-parity](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
