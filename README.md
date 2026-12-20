@@ -53,6 +53,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2295-replace-elements-in-an-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -69,6 +70,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -154,4 +156,8 @@
 | [0001-two-sum](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [2295-replace-elements-in-an-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
