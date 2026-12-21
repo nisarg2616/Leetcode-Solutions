@@ -44,6 +44,7 @@
 | [0001-two-sum](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0027-remove-element) |
+| [0078-subsets](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0198-house-robber](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0414-third-maximum-number](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -118,6 +119,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0078-subsets) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Two Pointers
 |  |
@@ -160,4 +162,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
