@@ -30,6 +30,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -107,6 +108,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -144,6 +146,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -158,6 +161,7 @@
 | [0001-two-sum](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [2295-replace-elements-in-an-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -166,4 +170,8 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0078-subsets) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
