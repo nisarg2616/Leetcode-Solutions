@@ -9,6 +9,7 @@
 | [0319-bulb-switcher](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [3360-stone-removal-game](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
@@ -118,11 +119,13 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Two Pointers
 |  |
@@ -179,4 +182,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
