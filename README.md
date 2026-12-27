@@ -15,6 +15,7 @@
 | [3360-stone-removal-game](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -33,6 +34,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -41,6 +43,7 @@
 | [3360-stone-removal-game](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/4020-elevator-requests-i) |
 ## Array
 |  |
