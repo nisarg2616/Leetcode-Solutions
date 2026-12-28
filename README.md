@@ -91,6 +91,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Search Tree
@@ -105,6 +106,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Sorting
@@ -129,6 +131,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Bit Manipulation
@@ -196,5 +199,6 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
