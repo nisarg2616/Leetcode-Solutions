@@ -27,6 +27,7 @@
 | [0013-roman-to-integer](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [1021-remove-outermost-parentheses](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -162,6 +163,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
@@ -191,6 +193,7 @@
 ## Counting
 |  |
 | ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
