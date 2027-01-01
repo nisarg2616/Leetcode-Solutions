@@ -6,6 +6,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
+| [0096-unique-binary-search-trees](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0319-bulb-switcher](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
@@ -100,6 +102,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0278-first-bad-version](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
@@ -109,6 +112,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
@@ -160,6 +164,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [3693-climbing-stairs-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/3693-climbing-stairs-ii) |
 ## Greedy
