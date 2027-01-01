@@ -101,6 +101,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -208,4 +209,8 @@
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nisarg2616/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
